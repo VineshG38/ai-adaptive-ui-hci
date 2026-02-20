@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Adaptive UI System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Adaptive User Interface Demo</h1>
+
+    <form action="/submit" method="POST">
+        <label>Time Spent (minutes):</label>
+        <input type="number" name="time_spent" step="0.1" required>
+
+        <label>Number of Clicks:</label>
+        <input type="number" name="clicks" required>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

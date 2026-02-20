@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Adaptive Dashboard</h1>
+
+    {% if preference == "Advanced Mode" %}
+        <div class="advanced">
+            <h2>Advanced User Interface</h2>
+            <p>Detailed analytics and expert tools enabled.</p>
+        </div>
+    {% else %}
+        <div class="beginner">
+            <h2>Beginner Friendly Interface</h2>
+            <p>Simplified layout with guided assistance.</p>
+        </div>
+    {% endif %}
+
+    <a href="/">Go Back</a>
+</body>
+</html>
